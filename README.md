@@ -71,3 +71,4 @@ It decodes CR3, CR2, NEF, ARW, RAF, ORF, RW2, DNG, and JPEG XL, plus standard TI
 On1, Photo Raw, and related marks are trademarks of ON1, Inc. Camera and file format names referenced here belong to their respective owners. Version numbers and release dates shown reflect the 2025 release line on Windows.
 
 <!-- m:1daa0a300c -->
+
